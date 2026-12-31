@@ -1,0 +1,20 @@
+# Material oficial da OBMEP (provas, recortes e impressões): não vai para o GitHub
+provas/
+simulados-impressao/
+ferramentas/recortes/
+
+# Dados pessoais de estudo e cópias de segurança
+dados/
+backups/
+_to_delete/
+ferramentas/rascunhos/
+ferramentas/gastas.json
+revisoes-para-marcar.txt
+
+# Lixo gerado
+*.bak-*
+__pycache__/
+node_modules/
+node/
+Thumbs.db
+Desktop.ini

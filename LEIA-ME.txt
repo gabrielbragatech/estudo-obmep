@@ -1,0 +1,95 @@
+﻿ESTUDO OBMEP — app de estudo no seu computador
+==============================================
+
+COMO ABRIR
+- Dê dois cliques em "iniciar.bat" (nesta pasta). Na primeira vez ele cria o atalho
+  "Estudo OBMEP" na área de trabalho; depois é só usar o atalho.
+- O app abre numa janela própria (Chrome ou Edge em modo aplicativo). Funciona sem internet.
+- Se o computador não tiver o Node.js (o "motor" do app), o iniciar.bat pergunta se pode
+  baixar uma cópia oficial (nodejs.org, uns 30 MB) que fica só dentro desta pasta.
+
+O QUE TEM
+- Menu (versão 1.8.0, 06/12/2026): só 5 botões, e o app abre no Mapa.
+  Mapa     o mapa metacognitivo, só para ler.
+  Revisar  o que revisar hoje (3 vagas da 1ª fase) e o resto da fila.
+  Placar   pontos de hoje, de 7 e de 30 dias, acerto por área, tipos de erro e, embaixo,
+           a Evolução inteira.
+  Feitas   tudo o que já foi feito, por data, com busca ("já fiz essa?").
+  Mais     todas as outras telas: Treino pelo app (Hoje), Caderno, Ideias, Protocolos,
+           Simulado e Configurações.
+  Nada foi apagado: as telas abaixo continuam iguais, só saíram do menu e ficam em Mais.
+- Hoje (em Mais → Treino pelo app): o treino do dia (revisões vencidas, uma irmã por revisão e novas), o dia mínimo
+  (2 fáceis), o treino livre (sem cronômetro, escolhendo assunto e faixa) e "Lógica"
+  (3 questões de lógica do banco, para aquecer).
+- Tela da questão: recorte da prova oficial, cronômetro, cartão A–E com confiança
+  (1 certeza, 2 dúvida, 3 chute), correção pelo gabarito oficial e solução oficial ao lado.
+  Atalhos: Enter (começar / conferir / próxima / retomar), A–E, 1–3, P (pausar).
+- Pausar: a questão some e o cronômetro para; o tempo da pausa não conta. Sair da tela ou
+  fechar a janela no meio de uma questão pausa sozinho.
+- Marquei a letra errada sem querer: depois de conferir (ou no Caderno → Histórico) dá para
+  corrigir a marcação. A troca fica anotada com a marcação original.
+- Caderno: erros com onde quebrou e reflexo (tipos: Conceito, Conta, Tempo, Rigor, Leitura e
+  Outro), Histórico de todas as questões feitas (app, chat e simulado; corrigir, tirar o que foi
+  registrado por engano, registrar questão feita fora do app), reflexos em flashcards, lacunas
+  de teoria (resumo de 3 linhas que volta em 21 dias) e favoritas.
+  No Editar dá para mudar tipo, motivo, família, etapa e data, marcar como resolvido e reabrir.
+- Protocolos: o que funciona (estratégias e dicas), do geral para o específico: Geral (vale
+  para qualquer questão) → assunto → família, cada um com passos em ordem e "Testar de memória".
+  Os gerais marcados aparecem no cartão do treino.
+- Ideias: insights e princípios (o porquê), em Área → tema → ideia. Cada ideia pode apontar
+  para os protocolos que nasceram dela, e o protocolo mostra de volta a ideia por trás.
+- Simulado: prova inteira em modo prova (2h30 corridas, cartão-resposta), a cada 15 dias e só
+  no sábado ou no domingo, com uma lista de provas guardadas só para isso (editável).
+- Evolução (embaixo do Placar): período (7, 30, 90 dias ou tudo), acerto por origem (app, chat, simulado), acerto
+  limpo, acerto por assunto, tempo (por assunto e por faixa), calibração, retenção, tipos de erro,
+  semana a semana, dias estudados e mapa de domínio.
+- Configurações: importar o bloco do chat (CADERNO-IMPORT v1), resumo da semana para colar no
+  chat, tamanho do treino, teto de tempo, limites da faixa automática, intervalos das revisões,
+  data da prova, dias e provas do simulado, tema claro/escuro e cópias de segurança.
+
+TRAVAS (PARA NÃO FAZER BESTEIRA)
+- Na tela Hoje, o quadro "Agora" diz o próximo passo. Cada tela tem um botão "?" com o
+  passo a passo.
+- Errou uma questão? Escreva onde quebrou. Se não der na hora, "Registrar depois": o erro fica
+  pendente no Caderno e o treino segue.
+- Simulado: só libera a cada 15 dias e só nos dias marcados (padrão: sábado e domingo), com
+  prova reservada e inédita (sugestão: a mais antiga) e uma lista de conferência antes de
+  começar. Descartar só nos primeiros 15 minutos. Durante o simulado o treino fica travado.
+- Sair no meio do simulado: o app avisa antes (o relógio da prova não para).
+- Excluir um erro do caderno só pelo "Editar". Restaurar uma cópia de segurança pede para
+  digitar RESTAURAR.
+
+REVISÕES (os intervalos mudam em Configurações)
+- Errou, ou acertou com dúvida/chute/fora do tempo → volta em 7 dias.
+- Revisão limpa (certa, com certeza e no tempo) → volta em 21 dias → limpa de novo: resolvido.
+- Revisão com dúvida repete a etapa; erro volta para a etapa 1.
+- Erro que veio do chat também conta como questão feita (errada) na Evolução.
+
+ONDE FICAM OS DADOS
+- dados\      seus erros, tentativas, simulados, lacunas e configurações (arquivos .json)
+- backups\    uma cópia automática por dia (as 30 mais recentes)
+- provas\     PDFs oficiais da OBMEP (provas e soluções)
+- catalogo\   o banco de questões (gabarito, recorte, assunto e família de cada questão)
+Não apague a pasta dados. Para levar para outro computador, copie a pasta inteira.
+De vez em quando use Configurações → "Exportar tudo" e guarde o arquivo fora do computador.
+
+ATUALIZAÇÕES
+- Versões novas chegam como arquivos novos das pastas servidor, web e catalogo.
+  A pasta dados nunca é trocada. Ao abrir, o app fecha a versão antiga sozinho.
+- Blocos CADERNO-IMPORT salvos como .txt em dados\entrada são importados sozinhos (ao abrir e
+  a cada 30 segundos). Depois vão para dados\entrada\importados (ou com-erro, com o motivo
+  na tela Hoje). Em "feitas" e "erros" o bloco pode trazer "resposta" (a letra marcada) e
+  "confianca" (certeza, dúvida ou chute); o app confere a letra com o gabarito.
+- ferramentas\  scripts que o Claude usa no chat (próxima questão, registro na fila). Ver
+  ferramentas\GUIA-CHAT.md.
+
+SE ALGO DER ERRADO
+- O app não abre: rode o iniciar.bat de novo e leia a mensagem. O registro fica em
+  dados\registro.log (mande para o Claude).
+- A janela diz que perdeu a conexão: feche e abra pelo atalho de novo.
+- Um gabarito ou recorte parece errado: use "Gabarito errado?" na questão; isso entra no
+  resumo da semana.
+
+Fontes: provas e soluções oficiais da OBMEP (www.obmep.org.br). A solução de 2005 veio de uma
+cópia do arquivo oficial, porque o link oficial está fora do ar.
+PDF.js (Mozilla, licença Apache 2.0) e fontes IBM Plex e Caveat (SIL Open Font License) vêm junto.
