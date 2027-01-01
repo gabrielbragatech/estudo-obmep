@@ -2,6 +2,10 @@
 
 App de estudo que eu fiz para treinar para a OBMEP (Nível 3). Roda no próprio computador, sem internet, numa janela própria do Chrome ou do Edge.
 
+## Demonstração
+
+https://github.com/user-attachments/assets/9147d01a-3385-48a5-ae8e-68f3b9d04414
+
 ## O que ele faz
 
 - **Treino do dia:** junta as revisões vencidas, questões novas e uma "irmã" de cada revisão (repetição espaçada).
